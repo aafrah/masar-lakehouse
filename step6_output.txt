@@ -1,0 +1,165 @@
+.venv/bin/python -m masar.pipeline
+:: loading settings :: url = jar:file:/workspaces/masar-lakehouse/.venv/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/vscode/.ivy2/cache
+The jars for the packages stored in: /home/vscode/.ivy2/jars
+io.delta#delta-spark_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-da4a26d7-5891-46b0-b793-7c84aad76666;1.0
+	confs: [default]
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+:: resolution report :: resolve 181ms :: artifacts dl 8ms
+	:: modules in use:
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   3   |   0   |   0   |   0   ||   3   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-da4a26d7-5891-46b0-b793-7c84aad76666
+	confs: [default]
+	0 artifacts copied, 3 already retrieved (0kB/5ms)
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+landed
+:: loading settings :: url = jar:file:/workspaces/masar-lakehouse/.venv/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/vscode/.ivy2/cache
+The jars for the packages stored in: /home/vscode/.ivy2/jars
+io.delta#delta-spark_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-0a5199bd-e955-49d6-a281-90568a346896;1.0
+	confs: [default]
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+:: resolution report :: resolve 190ms :: artifacts dl 8ms
+	:: modules in use:
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   3   |   0   |   0   |   0   ||   3   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-0a5199bd-e955-49d6-a281-90568a346896
+	confs: [default]
+	0 artifacts copied, 3 already retrieved (0kB/6ms)
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+registered bronze.trips
+registered bronze.drivers
+registered bronze.gps_pings
+[0m11:46:35  Running with dbt=1.8.10
+[0m11:46:35  This version of dbt is deprecated and no longer receives regular patches, including for known bugs. We recommend upgrading to a newer supported version of dbt: https://docs.getdbt.com/docs/dbt-versions
+[0m11:46:36  Registered adapter: spark=1.8.0
+[0m11:46:36  Unable to do partial parsing because saved manifest not found. Starting full parse.
+The `tests` config has been renamed to `data_tests`. Please see
+https://docs.getdbt.com/docs/build/data-tests#new-data_tests-syntax for more
+information.
+[0m11:46:37  Found 3 models, 5 data tests, 2 sources, 588 macros
+[0m11:46:37  
+:: loading settings :: url = jar:file:/workspaces/masar-lakehouse/.venv/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/vscode/.ivy2/cache
+The jars for the packages stored in: /home/vscode/.ivy2/jars
+io.delta#delta-spark_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-2965aff1-1408-4866-8ef2-e4026d38365f;1.0
+	confs: [default]
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+:: resolution report :: resolve 172ms :: artifacts dl 8ms
+	:: modules in use:
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   3   |   0   |   0   |   0   ||   3   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-2965aff1-1408-4866-8ef2-e4026d38365f
+	confs: [default]
+	0 artifacts copied, 3 already retrieved (0kB/6ms)
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[0m11:46:47  Concurrency: 1 threads (target='dev')
+[0m11:46:47  
+[0m11:46:47  1 of 8 START sql view model default.stg_drivers ................................ [RUN]
+[0m11:46:50  1 of 8 OK created sql view model default.stg_drivers ........................... [[32mOK[0m in 3.66s]
+[0m11:46:50  2 of 8 START sql view model default.stg_trips .................................. [RUN]
+[0m11:46:51  2 of 8 OK created sql view model default.stg_trips ............................. [[32mOK[0m in 0.41s]
+[0m11:46:51  3 of 8 START sql incremental model silver.trips ................................ [RUN]
+[0m11:47:04  3 of 8 OK created sql incremental model silver.trips ........................... [[32mOK[0m in 12.95s]
+[0m11:47:04  4 of 8 START test accepted_values_silver_trips_city__Riyadh__Jeddah__Dammam__Mecca__Medina  [RUN]
+[Stage 18:=========================>                              (23 + 4) / 50][Stage 18:=================================>                      (30 + 4) / 50][Stage 18:==========================================>             (38 + 4) / 50][Stage 18:======================================================> (49 + 1) / 50]                                                                                [0m11:47:06  4 of 8 PASS accepted_values_silver_trips_city__Riyadh__Jeddah__Dammam__Mecca__Medina  [[32mPASS[0m in 2.03s]
+[0m11:47:06  5 of 8 START test dbt_utils_accepted_range_silver_trips_fare_sar__False__0 ..... [RUN]
+[0m11:47:06  5 of 8 PASS dbt_utils_accepted_range_silver_trips_fare_sar__False__0 ........... [[32mPASS[0m in 0.52s]
+[0m11:47:06  6 of 8 START test not_null_silver_trips_trip_id ................................ [RUN]
+[0m11:47:07  6 of 8 PASS not_null_silver_trips_trip_id ...................................... [[32mPASS[0m in 0.47s]
+[0m11:47:07  7 of 8 START test relationships_silver_trips_driver_id__driver_id__ref_stg_drivers_  [RUN]
+[0m11:47:08  7 of 8 PASS relationships_silver_trips_driver_id__driver_id__ref_stg_drivers_ .. [[32mPASS[0m in 1.02s]
+[0m11:47:08  8 of 8 START test unique_silver_trips_trip_id .................................. [RUN]
+[0m11:47:08  8 of 8 PASS unique_silver_trips_trip_id ........................................ [[32mPASS[0m in 0.74s]
+[0m11:47:08  
+[0m11:47:08  Finished running 2 view models, 1 incremental model, 5 data tests in 0 hours 0 minutes and 31.17 seconds (31.17s).
+[0m11:47:09  
+[0m11:47:09  [32mCompleted successfully[0m
+[0m11:47:09  
+:: loading settings :: url = jar:file:/workspaces/masar-lakehouse/.venv/lib/python3.11/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/vscode/.ivy2/cache
+The jars for the packages stored in: /home/vscode/.ivy2/jars
+io.delta#delta-spark_2.12 added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-2b3d50b3-95eb-456e-8b22-b347ccd47419;1.0
+	confs: [default]
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+:: resolution report :: resolve 182ms :: artifacts dl 9ms
+	:: modules in use:
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   3   |   0   |   0   |   0   ||   3   |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-2b3d50b3-95eb-456e-8b22-b347ccd47419
+	confs: [default]
+	0 artifacts copied, 3 already retrieved (0kB/6ms)
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[land_bronze] OK
+[register_bronze] OK
+[build_silver] OK
+  added constraint max_fare: fare_sar < 1000
+[delta_controls] OK
+Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/8 [00:00<?, ?it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 144.25it/s]Calculating Metrics:  25%|██▌       | 2/8 [00:00<00:00, 127.95it/s]Calculating Metrics:  50%|█████     | 4/8 [00:01<00:01,  3.42it/s] Calculating Metrics:  50%|█████     | 4/8 [00:01<00:01,  3.42it/s]Calculating Metrics:  50%|█████     | 4/8 [00:01<00:01,  3.42it/s]Calculating Metrics:  62%|██████▎   | 5/8 [00:01<00:00,  3.42it/s]Calculating Metrics:  62%|██████▎   | 5/8 [00:01<00:00,  3.42it/s]Calculating Metrics:  88%|████████▊ | 7/8 [00:01<00:00,  5.83it/s]Calculating Metrics:  88%|████████▊ | 7/8 [00:01<00:00,  5.83it/s]Calculating Metrics:  88%|████████▊ | 7/8 [00:01<00:00,  5.83it/s]Calculating Metrics: 100%|██████████| 8/8 [00:01<00:00,  5.83it/s]Calculating Metrics: 100%|██████████| 8/8 [00:01<00:00,  5.83it/s]Calculating Metrics: 100%|██████████| 8/8 [00:01<00:00,  5.83it/s]Calculating Metrics: 100%|██████████| 8/8 [00:01<00:00,  5.24it/s]
+Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/10 [00:00<?, ?it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 320.85it/s]Calculating Metrics:  20%|██        | 2/10 [00:00<00:00, 194.04it/s]Calculating Metrics:  40%|████      | 4/10 [00:00<00:00, 39.21it/s] Calculating Metrics:  40%|████      | 4/10 [00:00<00:00, 39.21it/s]Calculating Metrics:  40%|████      | 4/10 [00:00<00:00, 39.21it/s]Calculating Metrics:  60%|██████    | 6/10 [00:00<00:00, 39.21it/s]Calculating Metrics:  60%|██████    | 6/10 [00:00<00:00, 39.21it/s]Calculating Metrics:  90%|█████████ | 9/10 [00:00<00:00,  9.04it/s]Calculating Metrics:  90%|█████████ | 9/10 [00:00<00:00,  9.04it/s]Calculating Metrics:  90%|█████████ | 9/10 [00:00<00:00,  9.04it/s]Calculating Metrics: 100%|██████████| 10/10 [00:01<00:00,  9.04it/s]Calculating Metrics: 100%|██████████| 10/10 [00:01<00:00,  9.04it/s]Calculating Metrics: 100%|██████████| 10/10 [00:01<00:00,  9.04it/s]Calculating Metrics: 100%|██████████| 10/10 [00:01<00:00,  9.95it/s]
+Calculating Metrics:   0%|          | 0/1 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/1 [00:00<?, ?it/s]Calculating Metrics: 100%|██████████| 1/1 [00:00<00:00, 3228.87it/s]Calculating Metrics: 100%|██████████| 1/1 [00:00<00:00, 1476.35it/s]Calculating Metrics: 100%|██████████| 1/1 [00:00<00:00, 1314.83it/s]Calculating Metrics: 100%|██████████| 1/1 [00:00<00:00, 1181.16it/s]
+Calculating Metrics:   0%|          | 0/11 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/11 [00:00<?, ?it/s]Calculating Metrics:  18%|█▊        | 2/11 [00:00<00:00, 136.71it/s]Calculating Metrics:  18%|█▊        | 2/11 [00:00<00:00, 92.76it/s] Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 31.39it/s]Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 31.39it/s]Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 31.39it/s]Calculating Metrics:  55%|█████▍    | 6/11 [00:00<00:00, 31.39it/s]Calculating Metrics:  55%|█████▍    | 6/11 [00:00<00:00, 31.39it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 29.30it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 29.30it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 29.30it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 29.30it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 29.30it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 29.30it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 23.00it/s]
+Calculating Metrics:   0%|          | 0/11 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/11 [00:00<?, ?it/s]Calculating Metrics:  18%|█▊        | 2/11 [00:00<00:00, 668.63it/s]Calculating Metrics:  18%|█▊        | 2/11 [00:00<00:00, 253.03it/s]Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 51.83it/s] Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 49.12it/s]Calculating Metrics:  55%|█████▍    | 6/11 [00:00<00:00, 64.69it/s]Calculating Metrics:  55%|█████▍    | 6/11 [00:00<00:00, 63.05it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 36.73it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 36.73it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 36.73it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 36.73it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 36.73it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 36.73it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 27.49it/s]
+Calculating Metrics:   0%|          | 0/11 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/11 [00:00<?, ?it/s]Calculating Metrics:  18%|█▊        | 2/11 [00:00<00:00, 638.35it/s]Calculating Metrics:  18%|█▊        | 2/11 [00:00<00:00, 235.74it/s]Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 41.27it/s] Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 39.24it/s]Calculating Metrics:  36%|███▋      | 4/11 [00:00<00:00, 39.24it/s]Calculating Metrics:  55%|█████▍    | 6/11 [00:00<00:00, 39.24it/s]Calculating Metrics:  55%|█████▍    | 6/11 [00:00<00:00, 39.24it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 31.95it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 31.95it/s]Calculating Metrics:  82%|████████▏ | 9/11 [00:00<00:00, 31.95it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 31.95it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 31.95it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 31.95it/s]Calculating Metrics: 100%|██████████| 11/11 [00:00<00:00, 24.12it/s]
+Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]Calculating Metrics:   0%|          | 0/6 [00:00<?, ?it/s]Calculating Metrics:  33%|███▎      | 2/6 [00:00<00:00, 694.65it/s]Calculating Metrics:  33%|███▎      | 2/6 [00:00<00:00, 445.75it/s]Calculating Metrics:  67%|██████▋   | 4/6 [00:00<00:00, 37.18it/s] Calculating Metrics:  67%|██████▋   | 4/6 [00:00<00:00, 37.18it/s]Calculating Metrics:  67%|██████▋   | 4/6 [00:00<00:00, 37.18it/s]Calculating Metrics:  83%|████████▎ | 5/6 [00:00<00:00, 37.18it/s]Calculating Metrics:  83%|████████▎ | 5/6 [00:00<00:00, 37.18it/s]Calculating Metrics: 100%|██████████| 6/6 [00:00<00:00, 37.18it/s]Calculating Metrics: 100%|██████████| 6/6 [00:00<00:00, 37.18it/s]Calculating Metrics: 100%|██████████| 6/6 [00:00<00:00, 37.18it/s]Calculating Metrics: 100%|██████████| 6/6 [00:00<00:00, 17.00it/s]
+  trip_id_not_null   passed=True  bad_rows=0
+  trip_id_unique     passed=True  bad_rows=0
+  fare_is_double     passed=True  bad_rows=0
+  fare_positive      passed=True  bad_rows=0
+  city_known         passed=True  bad_rows=0
+  duration_sane      passed=True  bad_rows=0
+  fare_mean_sane     passed=True  bad_rows=0
+[quality_check] OK
+  zone_hourly_demand rows: 120
+[gold_zone_demand] OK
+bi_trips_safe rows: 44,371
+columns: ['trip_id', 'city', 'rider_pseudonym', 'driver_pseudonym', 'dropoff_area', 'fare_sar', 'distance_km', 'duration_min', 'started_at']
+[consumer_bi_safe] OK
+  bronze/trips                  48,200
+  bronze/drivers                 1,850
+  bronze/gps_pings             120,000
+  silver/trips                  44,371
+  gold/zone_hourly_demand          120
+  gold/bi_trips_safe            44,371
+[layer_counts] OK
